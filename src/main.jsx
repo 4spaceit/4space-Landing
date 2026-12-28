@@ -238,3 +238,25 @@ ReactDOM.createRoot(document.getElementById("root")).render(
     </BrowserRouter>
   </React.StrictMode>
 );
+
+
+
+// {
+//   "rewrites": [{ "source": "/(.*)", "destination": "/" }],
+//   "headers": [
+//     {
+//       "source": "/(.*)",
+//       "headers": [
+//         { "key": "Access-Control-Allow-Origin", "value": "*" },
+//         {
+//           "key": "Access-Control-Allow-Methods",
+//           "value": "GET, HEAD, OPTIONS"
+//         },
+//         {
+//           "key": "Access-Control-Allow-Headers",
+//           "value": "Origin, X-Requested-With, Content-Type, Accept"
+//         }
+//       ]
+//     }
+//   ]
+// }
