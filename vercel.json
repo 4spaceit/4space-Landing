@@ -2,13 +2,19 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/ar/:path*",
+      "source": "/ar",
       "has": [{ "type": "host", "value": "landing.4space.ae" }],
       "destination": "https://4space.ae/ar/",
       "permanent": false
     },
     {
-      "source": "/:path*",
+      "source": "/ar/(.*)",
+      "has": [{ "type": "host", "value": "landing.4space.ae" }],
+      "destination": "https://4space.ae/ar/",
+      "permanent": false
+    },
+    {
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "landing.4space.ae" }],
       "destination": "https://4space.ae/",
       "permanent": false
